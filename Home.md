@@ -1,4 +1,2 @@
-Welcome to the dev wiki!
+Autoplot's "github dev" area is a home for ac-hoc scripts demonstrating bugs (or more likely codes that now work but didn't before) and demonstration scripts.
 
-Can I embed videos?
-[[embed url=http://www.youtube.com/watch?v=6YbBmqUnoQM]]

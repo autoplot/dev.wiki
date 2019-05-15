@@ -1,2 +1,3 @@
 Autoplot's "github dev" area is a home for ac-hoc scripts demonstrating bugs (or more likely codes that now work but didn't before) and demonstration scripts.
 
+Eight-digit directories refer to the time the study was started, and four-digit directories refer to a bug ticket on Source Forge.  For example "2157" refers to the bug described at https://sourceforge.net/p/autoplot/bugs/2157/. (Note Source Forge has always been the host of Autoplot's code, and many references to Source Forge tickets exist within the code.)  Three-digit codes refer to feature tickets, like https://sourceforge.net/p/autoplot/feature-requests/678/.
